@@ -7,6 +7,14 @@ List of slides related to presentations for conferences/workshops and invited ta
 
 ## 2026
 
+[Speaking Both Languages: Law and Technology for Trustworthy Data Sharing](https://beatrizesteves.org/slides/2026/KGC-Online.pdf)<br>
+
+<details>
+
+- Presented at the [UK Knowledge Graphs x KGC: Encore Talks from the 2026 Symposium](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd.in%2Fp%2FehyEPexn&urlhash=eLRV&mt=J5yzSKlHuNNqxUUYwAwZCcGiRBfyUjAkl_L8Qs8_1_KGdI9_8ISATCZwO4v0ba9ZGE0fG6to82wBKJhh9Ex7wbo3l98ZBrfCs1TGRd38Y45bsnZ7yVIoBfBPd9mrNJ01f61XhQODgRPU6a6qjAaKC_0jgLHHruP_HpFe2GuQRuKUcl-3JQ&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BRmDadooESlywAF1Nf5wjCQ%3D%3D).
+
+</details>
+
 [Bridging Law and Technology for Trustworthy Data Sharing and Policy](https://beatrizesteves.org/slides/2026/UKKGS.pdf)<br>
 
 <details>
