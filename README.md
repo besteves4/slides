@@ -15,6 +15,14 @@ List of slides related to presentations for conferences/workshops and invited ta
 
 </details>
 
+[Rights that run](https://beatrizesteves.org/slides/2026/JURIX-RT4RJ.pdf)<br>
+
+<details>
+
+- Presented at the [Regulatory Technology for Rights & Justice Workshop (RT4RJ 2026))](https://rt4rj.github.io) co-located with the [39th International Conference on Legal Knowledge and Information Systems (JURIX 2026)](https://www.irit.fr/jurix2026/).
+
+</details>
+
 [Bridging Law and Technology for Trustworthy Data Sharing and Policy](https://beatrizesteves.org/slides/2026/UKKGS.pdf)<br>
 
 <details>
